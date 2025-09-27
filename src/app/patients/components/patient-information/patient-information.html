@@ -1,0 +1,25 @@
+<h1>
+  {{ 'patient.title' | translate }}
+</h1>
+
+@for (item of patients; let i = $index; track item.id.value) {
+  <mat-card>
+    <mat-card-header>
+      <h2>#{{ i }} - {{ item.id.value }}</h2>
+    </mat-card-header>
+
+    <mat-card-content>
+      <p><strong>{{ 'patient.email' | translate }}:</strong> {{ item.email }}</p>
+      <p><strong>{{ 'patient.name' | translate }}:</strong> {{ item.name.first }} {{ item.name.last }}</p>
+      <p><strong>{{ 'patient.address' | translate }}:</strong> {{ item.location.street }}</p>
+      <p><strong>{{ 'patient.phone' | translate }}:</strong> {{ item.phone }}</p>
+      <p><strong>{{ 'patient.gender' | translate }}:</strong> {{ item.gender }}</p>
+    </mat-card-content>
+
+    <mat-card-footer>
+      <button mat-raised-button color="warn" (click)="removePatient(i)">
+        {{ 'patient.remove' | translate }}
+      </button>
+    </mat-card-footer>
+  </mat-card>
+}

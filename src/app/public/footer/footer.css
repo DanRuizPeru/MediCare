@@ -1,0 +1,26 @@
+:host {
+  display: block;
+}
+
+footer {
+  background: #f5f7fa; // gris claro para no cargar demasiado
+border-top: 1px solid #e0e0e0;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #555;
+
+  p {
+    margin: 0.3rem 0;
+  }
+
+  a {
+    color: #1976d2;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

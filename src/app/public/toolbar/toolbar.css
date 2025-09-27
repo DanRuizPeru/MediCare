@@ -1,0 +1,45 @@
+:host {
+  display: block;
+}
+
+mat-toolbar {
+  background: #1976d2; // azul médico primario
+color: #fff;
+  padding: 0 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+
+  span {
+    display: flex;
+    align-items: center;
+  }
+
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  app-language-switcher {
+    button {
+      border: 1px solid #fff;
+      border-radius: 6px;
+      padding: 0.3rem 0.8rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      background: transparent;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: rgba(255,255,255,0.15);
+      }
+
+      &.active {
+        background: #fff;
+        color: #1976d2;
+        box-shadow: 0 2px 6px rgba(255,255,255,0.3);
+      }
+    }
+  }
+}

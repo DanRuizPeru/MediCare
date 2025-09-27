@@ -1,0 +1,18 @@
+{
+  "patient": {
+    "email": "Correo",
+    "name": "Nombre",
+    "address": "Direccion",
+    "phone": "Telefono",
+    "gender": "Genero",
+    "title": "Informacion de los Pacientes",
+    "remove": "Eliminar Paciente"
+  },
+  "toolbar": {
+    "title": "Demostracion de la Api de Health Data"
+  },
+  "footer": {
+    "copyright": "Copyright © 2024 Health Data Analytics. Todos los derechos reservados.",
+    "devby": "Desarrollado por"
+  }
+}

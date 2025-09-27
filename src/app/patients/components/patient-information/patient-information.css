@@ -1,0 +1,62 @@
+:host {
+  display: block;
+  padding: 2rem;
+  background: #f5f7fa; // gris claro para fondo médico
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1976d2; // azul primario
+font-weight: 600;
+}
+
+mat-card {
+  margin: 1rem auto;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  mat-card-header {
+    background: #e3f2fd; // azul claro
+  padding: 0.8rem 1rem;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0;
+      color: #1976d2;
+    }
+  }
+
+  mat-card-content {
+    padding: 1rem 1.5rem;
+
+    p {
+      margin: 0.4rem 0;
+      font-size: 0.95rem;
+      color: #444;
+
+      strong {
+        color: #222;
+      }
+    }
+  }
+
+  mat-card-footer {
+    background: #fafafa;
+    padding: 0.6rem 1rem;
+    border-top: 1px solid #eee;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    font-size: 0.85rem;
+    color: #555;
+  }
+}

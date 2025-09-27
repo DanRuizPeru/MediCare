@@ -1,0 +1,19 @@
+{
+  "patient": {
+    "email": "Email",
+    "name": "Name",
+    "address": "Address",
+    "phone": "Phone",
+    "gender": "Gender",
+    "title": "Patient Information",
+    "remove": "Remove Patient"
+  },
+  "toolbar": {
+    "title": "Health Data API Showcase"
+  },
+  "footer": {
+    "copyright": "Copyright © 2024 Health Data Analytics. All rights reserved.",
+    "devby": "Developed by"
+  }
+
+}
